@@ -1,0 +1,42 @@
+{
+  "categories": [
+    { "id": "entrees", "label": "Entrées & Snacks" },
+    { "id": "plats", "label": "Plats principaux" },
+    { "id": "accompagnements", "label": "Accompagnements" },
+    { "id": "desserts", "label": "Desserts & Boissons" }
+  ],
+  "dishes": [
+    {
+      "id": "ailes-poulet",
+      "name": "Ailes de poulet épicées",
+      "category": "entrees",
+      "description": "Ailes de poulet marinées aux épices maison, frites et croustillantes.",
+      "price": null,
+      "image": "assets/images/ailes-poulet.jpg"
+    },
+    {
+      "id": "beignets",
+      "name": "Beignets",
+      "category": "entrees",
+      "description": "Beignets moelleux faits maison, parfaits à l'apéritif ou en accompagnement.",
+      "price": null,
+      "image": "assets/images/beignets.jpg"
+    },
+    {
+      "id": "poulet-mayo",
+      "name": "Poulet Mayo",
+      "category": "plats",
+      "description": "Poulet braisé nappé d'une sauce mayonnaise relevée, un classique revisité.",
+      "price": null,
+      "image": "assets/images/poulet-mayo.jpg"
+    },
+    {
+      "id": "bananes-plantain",
+      "name": "Bananes plantain",
+      "category": "accompagnements",
+      "description": "Bananes plantain mûres frites, douces et fondantes.",
+      "price": null,
+      "image": "assets/images/bananes-plantain.jpg"
+    }
+  ]
+}
